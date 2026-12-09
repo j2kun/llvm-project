@@ -32,6 +32,7 @@ add_tablegen(mlir-tblgen MLIR
   PassCAPIGen.cpp
   PassDocGen.cpp
   PassGen.cpp
+  PipelineGen.cpp
   RewriterGen.cpp
   SPIRVUtilsGen.cpp
   CppGenUtilities.cpp
